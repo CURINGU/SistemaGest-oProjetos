@@ -22,4 +22,9 @@ public class Project {
     public String getName() {
         return _name;
     }
+    
+    public User getManager()
+    {
+    	return _manager;
+    }
 }
